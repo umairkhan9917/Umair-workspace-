@@ -1,0 +1,9 @@
+{
+  "name":"Umair Workspace Online",
+  "short_name":"Umair Workspace",
+  "start_url":"./index.html",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#080a0f",
+  "theme_color":"#6c7cff"
+}
